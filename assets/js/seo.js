@@ -200,8 +200,7 @@
       "@type": "Person",
       "@id": PERSON_ID,
       "name": "Hussein",
-      "givenName": "Your",
-      "familyName": "Name",
+      "givenName": "Hussein",
       "alternateName": ["your-username"],
       "url": ORIGIN + "/",
       "image": {
@@ -278,8 +277,7 @@
     ensureMeta('meta[property="og:image"]', { property: "og:image", content: image });
     ensureMeta('meta[property="og:image:alt"]', { property: "og:image:alt", content: "Hussein" });
     ensureMeta('meta[property="og:locale"]', { property: "og:locale", content: loc.replace("-", "_") });
-    ensureMeta('meta[property="profile:first_name"]', { property: "profile:first_name", content: "Your" });
-    ensureMeta('meta[property="profile:last_name"]', { property: "profile:last_name", content: "Name" });
+    ensureMeta('meta[property="profile:first_name"]', { property: "profile:first_name", content: "Hussein" });
 
     ensureMeta('meta[name="twitter:card"]', { name: "twitter:card", content: "summary_large_image" });
     ensureMeta('meta[name="twitter:site"]', { name: "twitter:site", content: "@yourusername" });
