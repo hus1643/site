@@ -1437,14 +1437,14 @@ function initChaosCursor() {
         transform: translate(-50%, -50%);
         font-size: 30px;
         line-height: 1;
-        filter: drop-shadow(0 0 8px rgba(20, 255, 160, 0.75));
+        filter: drop-shadow(0 0 8px rgba(150, 197, 247, 0.75));
         transition: transform 70ms linear, filter 90ms ease;
         will-change: transform, filter;
       }
 
       .demo-chaos-cursor.is-clicking {
         transform: translate(-50%, -50%) scale(0.76) rotate(-10deg);
-        filter: drop-shadow(0 0 14px rgba(255, 70, 130, 0.85));
+        filter: drop-shadow(0 0 14px rgba(169, 211, 255, 0.85));
       }
 
       .demo-chaos-cursor.is-hidden {
@@ -1462,7 +1462,7 @@ function initChaosCursor() {
         transform: translate(-50%, -50%);
         opacity: 1;
         will-change: transform, opacity, filter;
-        text-shadow: 0 0 10px rgba(255, 255, 255, 0.25), 0 0 16px rgba(0, 255, 180, 0.25);
+        text-shadow: 0 0 10px rgba(242, 244, 255, 0.25), 0 0 16px rgba(147, 172, 181, 0.25);
       }
 
       .demo-chaos-trail.is-fading {

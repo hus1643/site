@@ -136,11 +136,16 @@
   --u: calc(min(100vw, var(--sheet-max)) / 612);
   --vw: 100vw;
 
-  --ink: #000;
-  --paper: #fff;
-  --link: #7f7f7f;          /* the PDF's own 50% grey for hyperlinks */
-  --link-hot: #467785;      /* the portfolio sheet's teal, on hover  */
-  --accent: #f2aa83;        /* and its apricot, for the sweep        */
+  --palette-olive: #6c756bff;
+  --palette-cadet-gray: #93acb5ff;
+  --palette-jordy-blue: #96c5f7ff;
+  --palette-uranian-blue: #a9d3ffff;
+  --palette-ghost-white: #f2f4ffff;
+  --ink: var(--palette-olive);
+  --paper: var(--palette-ghost-white);
+  --link: var(--palette-olive);
+  --link-hot: var(--palette-jordy-blue);
+  --accent: var(--palette-jordy-blue);
 
   /* Fraunces "72pt SuperSoft" == opsz 72, SOFT 100. The CV's PDF sets
      WONK 0 — its ampersands and 'a's are the plain forms, not the
@@ -230,7 +235,7 @@ a:focus-visible {
   font-weight: 600;
   font-variation-settings: var(--hard);
   letter-spacing: 0.01em;
-  color: #22252b;
+  color: var(--palette-olive);
   text-decoration: none;
   background-image: none;
   padding: 7px 13px;
@@ -246,7 +251,7 @@ a:focus-visible {
 .floating-nav .pill:hover {
   background-color: #fff;
   border-color: rgba(0, 0, 0, 0.28);
-  color: #14161a;
+  color: var(--palette-olive);
   transform: translateY(-2px);
 }
 
@@ -413,7 +418,7 @@ a:focus-visible {
 }
 .entry[data-sheet-target]:hover,
 .entry[data-sheet-target]:focus-visible {
-  background-color: rgba(70, 119, 133, 0.055);
+  background-color: rgba(169, 211, 255, 0.055);
 }
 .entry[data-sheet-target] .entry-title { position: relative; cursor: pointer; padding-right: calc(13 * var(--u)); }
 .entry[data-sheet-target] .entry-title::after {
@@ -464,7 +469,7 @@ a:focus-visible {
 }
 .crest:hover {
   transform: scale(1.32) rotate(-5deg);
-  filter: drop-shadow(0 0 calc(3.5 * var(--u)) rgba(70, 119, 133, 0.55)) saturate(1.3);
+  filter: drop-shadow(0 0 calc(3.5 * var(--u)) rgba(169, 211, 255, 0.55)) saturate(1.3);
 }
 a .crest { cursor: pointer; }
 
@@ -560,7 +565,7 @@ b, strong { font-weight: 700; }
 .prose b:hover,
 .bullets b:hover {
   color: var(--link-hot);
-  text-shadow: 0 0 calc(7 * var(--u)) rgba(70, 119, 133, 0.35);
+  text-shadow: 0 0 calc(7 * var(--u)) rgba(169, 211, 255, 0.35);
 }
 
 /* A bullet whose category label (Hackathons:, Modelling & Finance:,
@@ -578,7 +583,7 @@ b, strong { font-weight: 700; }
 }
 .bullets li[data-sheet-target]:hover,
 .bullets li[data-sheet-target]:focus-visible {
-  background-color: rgba(70, 119, 133, 0.055);
+  background-color: rgba(169, 211, 255, 0.055);
 }
 .bullets li[data-sheet-target]:focus-visible { outline: 2px solid var(--link-hot); outline-offset: -2px; }
 
@@ -813,7 +818,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   transform: translateY(calc(-0.9 * var(--u)));
   border-color: var(--link-hot);
   color: var(--link-hot);
-  box-shadow: 0 calc(1.4 * var(--u)) calc(4 * var(--u)) rgba(20, 24, 34, 0.14);
+  box-shadow: 0 calc(1.4 * var(--u)) calc(4 * var(--u)) rgba(108, 117, 107, 0.14);
 }
 /* Tooltip, rendered from data-tip so nothing has to ship a library.
    Kept out of flow until it is wanted: a hidden-but-laid-out tooltip on
@@ -880,9 +885,9 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   margin: calc(6 * var(--u)) 0 0;
   max-width: calc(430 * var(--u));
   padding: calc(7 * var(--u)) calc(8 * var(--u));
-  border: max(0.8px, calc(0.6 * var(--u))) solid rgba(70, 119, 133, 0.35);
+  border: max(0.8px, calc(0.6 * var(--u))) solid rgba(169, 211, 255, 0.35);
   border-radius: calc(5 * var(--u));
-  background: linear-gradient(135deg, rgba(70, 119, 133, 0.09), rgba(242, 170, 131, 0.1));
+  background: linear-gradient(135deg, rgba(169, 211, 255, 0.09), rgba(150, 197, 247, 0.1));
   color: var(--ink);
   background-image: none;
   cursor: pointer;
@@ -902,7 +907,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
 .port-callout:focus-visible {
   transform: translateY(calc(-1.6 * var(--u)));
   border-color: var(--link-hot);
-  box-shadow: 0 calc(5 * var(--u)) calc(16 * var(--u)) rgba(70, 119, 133, 0.22);
+  box-shadow: 0 calc(5 * var(--u)) calc(16 * var(--u)) rgba(169, 211, 255, 0.22);
 }
 .port-callout-kicker {
   display: block;
@@ -925,7 +930,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   margin-top: calc(2 * var(--u));
   font-size: calc(6.97 * var(--u));
   line-height: calc(8.97 / 6.97);
-  color: #3d4046;
+  color: var(--palette-olive);
 }
 
 /* ── Sub-page masthead: the CV's name block, at half volume ─────── */
@@ -968,7 +973,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   margin: calc(var(--sz, 14px) / -2) 0 0 calc(var(--sz, 14px) / -2);
   z-index: 9;
   pointer-events: none;
-  color: var(--sc, #f2aa83);
+  color: var(--sc, var(--palette-jordy-blue));
   opacity: 0;
   will-change: transform, opacity;
   animation: spark-pop var(--dur, 900ms) cubic-bezier(0.22, 0.8, 0.3, 1) forwards;
@@ -1041,7 +1046,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   .entry { margin-bottom: 22px; }
   .entry-row { display: block; }
   .entry-title, .entry-date, .entry-role, .entry-where { font-size: 16px; }
-  .entry-date, .entry-where { text-align: left; margin-top: 1px; color: #55585e; }
+  .entry-date, .entry-where { text-align: left; margin-top: 1px; color: var(--palette-olive); }
   .entry-row + .entry-row { margin-top: 6px; }
 
   .crest { height: 17px; }
@@ -1064,7 +1069,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   .bullets--tight li::before { left: -19px; }
 
   .dated { display: block; }
-  .dated .when { display: block; text-align: left; margin-top: 2px; color: #55585e; }
+  .dated .when { display: block; text-align: left; margin-top: 2px; color: var(--palette-olive); }
 
   .chips { gap: 7px 7px; margin-top: 10px; }
   .chip { font-size: 13.5px; padding: 5px 10px; border-width: 1px; }
@@ -1202,7 +1207,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   color: var(--link-hot);
   border-color: var(--link-hot);
   transform: translateY(calc(-0.9 * var(--u)));
-  box-shadow: 0 calc(1.4 * var(--u)) calc(4 * var(--u)) rgba(20, 24, 34, 0.14);
+  box-shadow: 0 calc(1.4 * var(--u)) calc(4 * var(--u)) rgba(108, 117, 107, 0.14);
 }
 .head-open:active { transform: scale(0.95); }
 
@@ -1222,7 +1227,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   line-height: calc(9.46 / 7.47);
   max-width: calc(400 * var(--u));
   font-style: oblique 12deg;
-  color: #3d4046;
+  color: var(--palette-olive);
 }
 
 .page-grid {
@@ -1269,7 +1274,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
 .page-card:focus-visible {
   transform: translateY(calc(-1.6 * var(--u)));
   border-color: rgba(0, 0, 0, 0.3);
-  box-shadow: 0 calc(4 * var(--u)) calc(14 * var(--u)) rgba(20, 24, 34, 0.13);
+  box-shadow: 0 calc(4 * var(--u)) calc(14 * var(--u)) rgba(108, 117, 107, 0.13);
 }
 .page-card:hover::before,
 .page-card:focus-visible::before { transform: scaleX(1); }
@@ -1292,7 +1297,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
 .page-card-note {
   font-size: calc(6.97 * var(--u));
   line-height: calc(8.97 / 6.97);
-  color: #3d4046;
+  color: var(--palette-olive);
 }
 .page-card-path {
   margin-top: auto;
@@ -1310,25 +1315,25 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
    pointing at. It gets its own dark, glowing treatment, with a
    handful of embers that flare and drift down through it forever. */
 .page-card--portfolio {
-  background: radial-gradient(140% 130% at 50% 115%, #431c09 0%, #23120a 45%, #0e0806 100%);
-  border-color: rgba(242, 170, 131, 0.4);
-  color: #f2e7dc;
+  background: radial-gradient(140% 130% at 50% 115%, var(--palette-olive) 0%, var(--palette-olive) 45%, var(--palette-olive) 100%);
+  border-color: rgba(150, 197, 247, 0.4);
+  color: var(--palette-ghost-white);
 }
 .page-card--portfolio::before {
-  background: linear-gradient(90deg, #ff7a30, #ffd68a 55%, #ff7a30);
+  background: linear-gradient(90deg, var(--palette-uranian-blue), var(--palette-uranian-blue) 55%, var(--palette-uranian-blue));
   opacity: 0.85;
 }
 .page-card--portfolio:hover,
 .page-card--portfolio:focus-visible {
-  border-color: #ffb27a;
-  box-shadow: 0 calc(4 * var(--u)) calc(14 * var(--u)) rgba(20, 24, 34, 0.13),
-    0 0 calc(30 * var(--u)) rgba(255, 130, 55, 0.28);
+  border-color: var(--palette-jordy-blue);
+  box-shadow: 0 calc(4 * var(--u)) calc(14 * var(--u)) rgba(108, 117, 107, 0.13),
+    0 0 calc(30 * var(--u)) rgba(169, 211, 255, 0.28);
 }
-.page-card--portfolio .page-card-kicker { color: #ffb27a; }
-.page-card--portfolio .page-card-title { color: #fff4e8; text-shadow: 0 0 calc(12 * var(--u)) rgba(255, 170, 110, 0.4); }
-.page-card--portfolio .page-card-note { color: #d9c4b3; }
-.page-card--portfolio .page-card-path { color: #ffb27a; }
-.page-card--portfolio:hover .page-card-path { color: #ffd6ab; }
+.page-card--portfolio .page-card-kicker { color: var(--palette-jordy-blue); }
+.page-card--portfolio .page-card-title { color: var(--palette-ghost-white); text-shadow: 0 0 calc(12 * var(--u)) rgba(150, 197, 247, 0.4); }
+.page-card--portfolio .page-card-note { color: var(--palette-ghost-white); }
+.page-card--portfolio .page-card-path { color: var(--palette-jordy-blue); }
+.page-card--portfolio:hover .page-card-path { color: var(--palette-uranian-blue); }
 /* The running text sits in its own stacking context, above the
    embers layer, regardless of DOM order. */
 .page-card--portfolio .page-card-kicker,
@@ -1352,8 +1357,8 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: radial-gradient(circle, #fff2d9 0%, #ffab5e 46%, rgba(255, 122, 48, 0) 76%);
-  box-shadow: 0 0 6px 1px rgba(255, 150, 60, 0.85);
+  background: radial-gradient(circle, var(--palette-jordy-blue) 0%, var(--palette-uranian-blue) 46%, rgba(169, 211, 255, 0) 76%);
+  box-shadow: 0 0 6px 1px rgba(169, 211, 255, 0.85);
   opacity: 0;
   animation: ember-fall 5s ease-in infinite;
 }
@@ -1466,7 +1471,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   font-size: 12.5px;
   font-weight: 600;
   font-variation-settings: var(--hard);
-  color: #22252b;
+  color: var(--palette-olive);
   cursor: pointer;
   transition: transform 0.28s var(--ease-out), border-color 0.28s ease,
     color 0.28s ease;
@@ -1518,7 +1523,7 @@ a:hover .ico { fill: var(--link-hot); transform: translateY(-0.12em) scale(1.12)
   font-weight: 600;
   font-variation-settings: var(--soft);
 }
-.cv-sheet-more a { color: #22252b; }
+.cv-sheet-more a { color: var(--palette-olive); }
 .cv-sheet-more a:hover { color: var(--link-hot); }
 
 /* While a sheet is open the page behind is locked. */

@@ -56,12 +56,17 @@
   --u: calc(min(100vw, var(--sheet-max)) / 595);
   --vw: 100vw;
 
-  --ink: #000;
-  --paper: #fff;
-  --link: #467785;          /* the PDF's hyperlink teal            */
-  --accent: #f2aa83;        /* the PDF's award-line apricot        */
-  --frame: #000;            /* default screenshot frame stroke     */
-  --crypto-frame: #156082;
+  --palette-olive: #6c756bff;
+  --palette-cadet-gray: #93acb5ff;
+  --palette-jordy-blue: #96c5f7ff;
+  --palette-uranian-blue: #a9d3ffff;
+  --palette-ghost-white: #f2f4ffff;
+  --ink: var(--palette-olive);
+  --paper: var(--palette-ghost-white);
+  --link: var(--palette-olive);
+  --accent: var(--palette-jordy-blue);
+  --frame: var(--palette-olive);
+  --crypto-frame: var(--palette-cadet-gray);
 
   /* Fraunces "72pt SuperSoft" == opsz 72, SOFT 100, WONK 0 */
   --soft: "opsz" 72, "SOFT" 100, "WONK" 1;
@@ -111,7 +116,7 @@ a {
 }
 a:hover,
 a:focus-visible {
-  color: #1f5464;
+  color: var(--palette-uranian-blue);
   background-size: 100% 0.1em, 100% 0.055em;
 }
 
@@ -165,12 +170,12 @@ a:focus-visible {
 .floating-nav .pill:hover {
   background: rgba(255, 255, 255, 0.9);
   border-color: rgba(0, 0, 0, 0.12);
-  color: #14161a;
+  color: var(--palette-olive);
   transform: translateY(-2px);
 }
 /* Past the hero band the pills sit on white paper — flip them dark. */
 body.past-hero .floating-nav .pill {
-  color: #22252b;
+  color: var(--palette-olive);
   text-shadow: none;
   background: rgba(255, 255, 255, 0.82);
   border-color: rgba(0, 0, 0, 0.14);
@@ -185,26 +190,26 @@ body.past-hero .floating-nav .pill:hover { background: #fff; }
   font-size: 14px;
   font-weight: 800;
   padding: 9px 18px;
-  color: #14161a;
-  background: linear-gradient(90deg, var(--accent), #ffd9a8);
+  color: var(--palette-olive);
+  background: linear-gradient(90deg, var(--accent), var(--palette-uranian-blue));
   border: 1px solid rgba(0, 0, 0, 0.15);
   text-shadow: none;
-  box-shadow: 0 0 0 rgba(242, 170, 131, 0.6);
+  box-shadow: 0 0 0 rgba(150, 197, 247, 0.6);
   animation: nav-in 0.8s var(--ease-out) 0.9s forwards, cv-pulse 2.2s ease-in-out 1.7s infinite;
 }
 .floating-nav .pill--cv:hover {
-  background: linear-gradient(90deg, #ffd9a8, var(--accent));
-  color: #14161a;
+  background: linear-gradient(90deg, var(--palette-uranian-blue), var(--accent));
+  color: var(--palette-olive);
   transform: translateY(-2px) scale(1.04);
 }
 body.past-hero .floating-nav .pill--cv {
-  color: #14161a;
-  background: linear-gradient(90deg, var(--accent), #ffd9a8);
+  color: var(--palette-olive);
+  background: linear-gradient(90deg, var(--accent), var(--palette-uranian-blue));
   border-color: rgba(0, 0, 0, 0.15);
 }
 @keyframes cv-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(242, 170, 131, 0.55), 0 0 10px 2px rgba(242, 170, 131, 0.45); }
-  50% { box-shadow: 0 0 0 10px rgba(242, 170, 131, 0), 0 0 22px 6px rgba(242, 170, 131, 0.75); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(150, 197, 247, 0.55), 0 0 10px 2px rgba(150, 197, 247, 0.45); }
+  50% { box-shadow: 0 0 0 10px rgba(150, 197, 247, 0), 0 0 22px 6px rgba(150, 197, 247, 0.75); }
 }
 @media (prefers-reduced-motion: reduce) {
   .floating-nav .pill--cv { animation: none; }
@@ -341,7 +346,7 @@ body.past-hero .floating-nav .pill--cv {
   z-index: 4;
   pointer-events: none;
   border-radius: inherit;
-  background: linear-gradient(165deg, rgba(255, 247, 238, 0.62), rgba(70, 119, 133, 0.26));
+  background: linear-gradient(165deg, rgba(242, 244, 255, 0.62), rgba(169, 211, 255, 0.26));
   opacity: calc((1 - var(--dev, 1)) * 0.6);
 }
 .shot-in img {
@@ -397,8 +402,8 @@ body.past-hero .floating-nav .pill--cv {
 }
 .shot:hover .shot-in,
 .shot:focus-within .shot-in {
-  box-shadow: 0 calc(2.4 * var(--u)) calc(6.2 * var(--u)) rgba(20, 24, 34, 0.2),
-    0 calc(0.4 * var(--u)) calc(1.2 * var(--u)) rgba(20, 24, 34, 0.09);
+  box-shadow: 0 calc(2.4 * var(--u)) calc(6.2 * var(--u)) rgba(108, 117, 107, 0.2),
+    0 calc(0.4 * var(--u)) calc(1.2 * var(--u)) rgba(108, 117, 107, 0.09);
 }
 .shot:hover .shot-in img { filter: saturate(1.09) contrast(1.03); }
 .shot:hover .sheen { animation: sheen 0.95s var(--ease-out); }
@@ -629,7 +634,7 @@ body.past-hero .floating-nav .pill--cv {
   margin: calc(var(--sz, 14px) / -2) 0 0 calc(var(--sz, 14px) / -2);
   z-index: 9;
   pointer-events: none;
-  color: var(--sc, #f2aa83);
+  color: var(--sc, var(--palette-jordy-blue));
   opacity: 0;
   will-change: transform, opacity;
   animation: spark-pop var(--dur, 900ms) cubic-bezier(0.22, 0.8, 0.3, 1) forwards;
@@ -689,9 +694,9 @@ body.past-hero .floating-nav .pill--cv {
 }
 .hero-aurora {
   background:
-    radial-gradient(60% 120% at 18% 20%, rgba(242, 170, 131, 0.4), transparent 60%),
-    radial-gradient(52% 110% at 82% 78%, rgba(70, 119, 133, 0.45), transparent 62%),
-    radial-gradient(46% 90% at 52% 8%, rgba(255, 217, 168, 0.32), transparent 65%);
+    radial-gradient(60% 120% at 18% 20%, rgba(150, 197, 247, 0.4), transparent 60%),
+    radial-gradient(52% 110% at 82% 78%, rgba(169, 211, 255, 0.45), transparent 62%),
+    radial-gradient(46% 90% at 52% 8%, rgba(169, 211, 255, 0.32), transparent 65%);
   mix-blend-mode: soft-light;
   animation: aurora 22s ease-in-out infinite alternate;
 }
@@ -725,7 +730,7 @@ body.past-hero .floating-nav .pill--cv {
 .laurel { cursor: default; }
 .js .laurel.is-in:hover {
   transform: scale(1.24) rotate(9deg);
-  filter: drop-shadow(0 0 calc(4 * var(--u)) rgba(255, 199, 128, 0.95)) saturate(1.35);
+  filter: drop-shadow(0 0 calc(4 * var(--u)) rgba(150, 197, 247, 0.95)) saturate(1.35);
 }
 .js .laurel.is-in {
   transition: opacity 0.7s var(--ease-out),
@@ -828,7 +833,7 @@ body.past-hero .floating-nav .pill--cv {
 }
 .prose b:hover {
   color: var(--link);
-  text-shadow: 0 0 calc(7 * var(--u)) rgba(70, 119, 133, 0.4);
+  text-shadow: 0 0 calc(7 * var(--u)) rgba(169, 211, 255, 0.4);
 }
 .prose i:hover { color: #3b4149; }
 
@@ -838,7 +843,7 @@ body.past-hero .floating-nav .pill--cv {
 @supports (-webkit-background-clip: text) or (background-clip: text) {
   .accent:hover {
     background-image: linear-gradient(
-      90deg, var(--accent), #e98f5f 25%, #ffd9a8 50%, #e98f5f 75%, var(--accent)
+      90deg, var(--accent), var(--palette-uranian-blue) 25%, var(--palette-uranian-blue) 50%, var(--palette-uranian-blue) 75%, var(--accent)
     );
     background-size: 200% 100%;
     -webkit-background-clip: text;

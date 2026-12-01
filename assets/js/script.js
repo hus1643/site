@@ -7713,7 +7713,7 @@ if (IS_DEV) {
         <p class="settings-group-label">Appearance</p>
         <div class="settings-group">
           <div class="settings-row settings-row-segment">
-            <div class="settings-row-icon" style="background:linear-gradient(135deg,#667eea,#764ba2);">🎨</div>
+            <div class="settings-row-icon" style="background:linear-gradient(135deg,#96c5f7,#93acb5);">🎨</div>
             <span class="settings-row-label">Theme</span>
             <div class="theme-segment" role="radiogroup" aria-label="Theme">
               <button type="button" class="theme-segment-option" role="radio" aria-checked="false" data-theme-mode="system">system</button>
@@ -7723,27 +7723,27 @@ if (IS_DEV) {
             </div>
           </div>
           <div class="settings-row settings-row-dropdown">
-            <div class="settings-row-icon" style="background:linear-gradient(135deg,#11998e,#38ef7d);">🌐</div>
+            <div class="settings-row-icon" style="background:linear-gradient(135deg,#93acb5,#a9d3ff);">🌐</div>
             <span class="settings-row-label">Language</span>
             <div class="lang-dropdown-mount" data-options="en,fr,it,ja,zh" aria-label="Default language"></div>
           </div>
           <div class="settings-row settings-row-toggle">
-            <div class="settings-row-icon" style="background:linear-gradient(135deg,#f7971e,#ffd200);">⚡</div>
+            <div class="settings-row-icon" style="background:linear-gradient(135deg,#a9d3ff,#96c5f7);">⚡</div>
             <span class="settings-row-label">Performance Mode</span>
             <button type="button" class="ios-toggle" role="switch" aria-checked="false" data-toggle="perf" aria-label="Toggle performance mode" aria-keyshortcuts="Meta+Slash Control+Slash"><span class="ios-toggle-track"><span class="ios-toggle-thumb"></span></span></button>
           </div>
           <div class="settings-row settings-row-toggle">
-            <div class="settings-row-icon" style="background:linear-gradient(135deg,#2193b0,#6dd5ed);">🎬</div>
+            <div class="settings-row-icon" style="background:linear-gradient(135deg,#96c5f7,#f2f4ff);">🎬</div>
             <span class="settings-row-label">Video Background</span>
             <button type="button" class="ios-toggle" role="switch" aria-checked="false" data-toggle="video-bg" aria-label="Toggle video background" aria-keyshortcuts="Meta+Semicolon Control+Semicolon"><span class="ios-toggle-track"><span class="ios-toggle-thumb"></span></span></button>
           </div>
           <div class="settings-row settings-row-toggle">
-            <div class="settings-row-icon" style="background:linear-gradient(135deg,#8e2de2,#c471ed);">🫧</div>
+            <div class="settings-row-icon" style="background:linear-gradient(135deg,#93acb5,#96c5f7);">🫧</div>
             <span class="settings-row-label">Bubbles Animation</span>
             <button type="button" class="ios-toggle" role="switch" aria-checked="false" data-toggle="animation" aria-label="Toggle background animation" aria-keyshortcuts="Meta+Backslash Control+Backslash"><span class="ios-toggle-track"><span class="ios-toggle-thumb"></span></span></button>
           </div>
           <div class="settings-row settings-row-toggle">
-            <div class="settings-row-icon" style="background:linear-gradient(135deg,#e0e0e0,#ffffff);">🧹</div>
+            <div class="settings-row-icon" style="background:linear-gradient(135deg,#f2f4ff,#a9d3ff);">🧹</div>
             <span class="settings-row-label">Marie Kondo Mode</span>
             <button type="button" class="ios-toggle" role="switch" aria-checked="false" data-toggle="marie-kondo" aria-label="Toggle Marie Kondo mode" aria-keyshortcuts="Meta+KeyM Control+KeyM"><span class="ios-toggle-track"><span class="ios-toggle-thumb"></span></span></button>
           </div>

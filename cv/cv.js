@@ -284,7 +284,7 @@
       '<svg viewBox="0 0 24 24" aria-hidden="true">' +
       '<path fill="currentColor" d="M12 0c1.05 7.6 4.4 10.95 12 12-7.6 1.05-10.95 4.4-12 12-1.05-7.6-4.4-10.95-12-12C7.6 10.95 10.95 7.6 12 0Z"/>' +
       "</svg>";
-    var COLOURS = ["#f2aa83", "#467785", "#ffd9a8", "#9ec7d3", "#e98f5f", "#c9ced4"];
+    var COLOURS = ["#96c5f7", "#a9d3ff", "#93acb5", "#6c756b", "#a9d3ff", "#93acb5"];
     var MAX_LIVE = 26;
     var live = 0;
 
